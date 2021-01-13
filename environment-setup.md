@@ -33,7 +33,7 @@ https://code.visualstudio.com/
 `firebase.config.js`という名前のファイル(バージョン2では`firebase.config.ts`)  
 をディレクトリ直下に作成  
 #### ここからは先輩を捕まえましょう
-firebaseのプロジェクト（開発用、本番用）にメンバーを**開発管理者**で追加してもらうのと  
+firebaseのプロジェクト（開発用、本番用）に**開発管理者**で追加してもらうのと  
 プロジェクトのFirebase SDK snippetの場所を教えてもらう  
 Firebase SDK snippetを`firebase.config.js`にコピペ
 
