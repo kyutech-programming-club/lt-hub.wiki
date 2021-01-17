@@ -38,9 +38,9 @@ firebaseのプロジェクト（開発用、本番用）に**開発管理者**�
 Firebase SDK snippetを`firebase.config.js`にコピペ
 
 ## 動作確認
-パッケージインストール  
+- パッケージインストール  
 `npm run install`  
-起動  
+- 起動  
 `npm run serve`
 
 # osごと（いらんかも）
