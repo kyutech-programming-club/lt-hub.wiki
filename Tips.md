@@ -1,2 +1,5 @@
 # src/components/Header.vue
+左側のハンバーガーメニュー(v-navigation-drawer内)とヘッダー部分(v-app-bar内)
+GoogleAuth.vue(google認証)がcomponents,<google-auth />で表示させてる。
 # src/components/GoogleAuth.vue
+google認証機能
