@@ -3,3 +3,4 @@
 GoogleAuth.vue(google認証)がcomponents,<google-auth />で表示させてる。
 # src/components/GoogleAuth.vue
 google認証機能
+created():user情報を操作しログイン状態をnullかそうでないかで判別　[firebase.auth().onAuthStateChanged()のドキュメント](https://firebase.google.com/docs/auth/web/manage-users?hl=ja) <br>
