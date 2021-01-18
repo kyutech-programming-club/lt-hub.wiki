@@ -34,5 +34,5 @@ issueがない時は書かない
 2. issue番号（#1）
 3. 詳しい説明（スペースは_で繋げる）
 
-例：issue番号113のブランチ、GoogleAuth非同期処理のthenをawaitに置き換える
+例：issue番号113のブランチ、GoogleAuth非同期処理のthenをawaitに置き換える<br>
  -> refactor/#113_replace_then_with_async
