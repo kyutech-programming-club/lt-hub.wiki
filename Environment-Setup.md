@@ -39,7 +39,8 @@ Firebase SDK snippetを`firebase.config.js`にコピペ
 
 ## 動作確認
 - パッケージインストール  
-`npm install`  
+~~`npm install`~~ 
+`npm ci`   
 - 起動  
 `npm run serve`
 
